@@ -39,5 +39,3 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/sq-push?username=joel18200&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/sq-push?username=joel18200&mode=dark&v=2026-11-11" width="100%" alt="git push origin main: everything up-to-date" /></picture>
 </p>
-
-<p align="center"><sub>Red Squares made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=joel18200">GitSkins</a></sub></p>
